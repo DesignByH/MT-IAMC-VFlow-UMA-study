@@ -1,6 +1,6 @@
 # MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware
 
-**Author:** Chris H. · **Released:** 8 December 2026 · *Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending (U.S. Provisional Patent Applications Filed)*
+**Author:** Chris H. · **Released:** 8 December 2026 · *Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
 
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
 ![Disclosure: Option A-Lite](https://img.shields.io/badge/disclosure-Option%20A--Lite%20Kerckhoffs-0d9488)
@@ -271,7 +271,7 @@ Calibrating discrete-event simulation strictly on measured DDR5 (`91.23 GB/s` re
 
 1. **Architectural & Hardware Physics Limitations:** As detailed in § 2.2, pure Ring-3 isolation does not defend against Ring-0 kernel compromise, hypervisor VMI, physical PCIe DMA, `SeDebugPrivilege`, or simultaneous dual-share DRAM capture; active-slot write malleability makes OS DACL hardening (`S-1-3-4` + `VULN-07` thread-pool sweep) mandatory; single slabs must remain $< 64\text{ GiB}$ with strictly unique $(\text{epoch}, \text{slab nonce})$ pairs; bulk batch-1 `70B` dense LLM decode remains PCIe-bound (`1.73 tok/s` `[MODEL]` vs. `5.12–16.38 tok/s` hardware UMA, and `8.91 s/tok` if bulk-encrypted via CPU `VFST`); and non-coherent `4 KiB` pointer-chasing/atomics hit a `45×–103×` Tier-3 PCIe wall.
 2. **Option A-Lite & Trade-Secret Redactions:** In accordance with Kerckhoffs's principle and Option A-Lite IP hygiene, this public manuscript omits production magic hex constants, exact internal domain-separation strings, exact C-ABI struct layouts and internal symbols, proprietary GPU control-curve LUT weights, closed-source runtime integration hooks, build seeds, local paths, and commercial pricing schedules.
-3. **Planned Verification Artifact Release:** Following U.S. provisional patent filing, we plan to release a standalone, signed black-box verification binary, deterministic KAT / Dudect / share-independence test vectors (using public non-production seeds), `VFlow-UMA` Static-VA A/B harness scripts, and anonymized raw JSON benchmark logs so external reviewers can reproduce every `[MEAS]` metric in §§ 4–5 without exposing commercial integration code.
+3. **Planned Verification Artifact Release:** We plan to release a standalone, signed black-box verification binary, deterministic KAT / Dudect / share-independence test vectors (using public non-production seeds), `VFlow-UMA` Static-VA A/B harness scripts, and anonymized raw JSON benchmark logs so external reviewers can reproduce every `[MEAS]` metric in §§ 4–5 without exposing commercial integration code.
 
 ---
 
@@ -309,4 +309,4 @@ Active-memory plaintext exposure and out-of-VRAM AI paging cliffs on everyday Wi
 
 ---
 
-*Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending (U.S. Provisional Patent Applications Filed) · Study text and figures licensed under [CC BY 4.0](LICENSE).*
+*Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending · Study text and figures licensed under [CC BY 4.0](LICENSE).*
