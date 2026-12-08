@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware"
+message: "If you reference this Option A-Lite public study or benchmark graphs, please cite it using these metadata."
+type: report
+authors:
+  - family-names: "H."
+    given-names: "Chris"
+date-released: "2026-12-08"
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study"
+keywords:
+  - active-memory-cryptography
+  - domain-oriented-masking
+  - windows-security
+  - post-quantum-cryptography
+  - unified-memory
+  - vram-streaming
+  - wddm
