@@ -2,6 +2,7 @@
 
 **Author:** Chris H. · **Released:** 8 December 2026 · *Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
 
+[![DOI: 10.5281/zenodo.24972486](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24972486-blue)](https://doi.org/10.5281/zenodo.24972486)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
 ![Disclosure: Option A-Lite](https://img.shields.io/badge/disclosure-Option%20A--Lite%20Kerckhoffs-0d9488)
 [![6-Page 300-DPI Graphs PDF](https://img.shields.io/badge/PDF-6--Page%20300--DPI%20Graphs-1d4ed8)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf)

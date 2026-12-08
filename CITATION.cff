@@ -7,6 +7,7 @@ authors:
     given-names: "Chris"
 date-released: "2026-12-08"
 version: "1.0.0"
+doi: "10.5281/zenodo.24972486"
 license: CC-BY-4.0
 repository-code: "https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study"
 keywords:
