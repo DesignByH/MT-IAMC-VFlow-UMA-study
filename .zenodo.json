@@ -1,0 +1,26 @@
+{
+  "title": "MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "publication_date": "2026-12-08",
+  "creators": [
+    {
+      "name": "H., Chris"
+    }
+  ],
+  "description": "Option A-Lite Kerckhoffs-compliant public study and 6-page 300-DPI benchmark packet evaluating pure user-mode active-memory cryptography (MT-IAMC + V-Laut v3.1: 0/8 same-user infostealer leaks, 0.000000% plaintext across 138.12 MB RAM scrape, 4.05 GB/s 16T streaming, 38.5-85.5 ns DOM predicates) and Static-VA software unified memory (VFlow-UMA on RTX 5080 16 GB: 2.76x/2.19x GGUF MoE at 36.47 W and 73.56x 20 GiB BF16 B=512 prefill rescue with 0 VA drift and MSE = 0.0). Patent Pending. Engineered and validated with AVC (Advanced Vision Coordinator).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "MT-IAMC",
+    "V-Laut",
+    "VFlow-UMA",
+    "active-memory cryptography",
+    "domain-oriented masking",
+    "Windows security",
+    "post-quantum cryptography",
+    "unified memory",
+    "VRAM management",
+    "WDDM"
+  ]
+}
