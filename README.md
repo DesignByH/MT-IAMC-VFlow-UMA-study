@@ -4,12 +4,11 @@
 
 [![DOI: 10.5281/zenodo.24972486](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24972486-blue)](https://doi.org/10.5281/zenodo.24972486)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
-![Disclosure: Option A-Lite](https://img.shields.io/badge/disclosure-Option%20A--Lite%20Kerckhoffs-0d9488)
-[![6-Page 300-DPI Graphs PDF](https://img.shields.io/badge/PDF-6--Page%20300--DPI%20Graphs-1d4ed8)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf)
+[![6-Page Performance Graphs PDF](https://img.shields.io/badge/PDF-6--Page%20Performance%20Graphs-1d4ed8)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf)
 
-**Companion Artifacts & Sister Studies:** [6-Page 300-DPI Performance Graphs PDF (`MT_IAMC_VFlow_UMA_Public_Graphs.pdf`)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf) · [Sister ComfyUI Study (`VFlow Local`)](https://github.com/DesignByH/VFlow-Local-study) · [Sister DX12 Gaming Study (`VFlow / GFlow`)](https://github.com/DesignByH/VFlow-study)
+**Companion Artifacts & Sister Studies:** [6-Page Performance Graphs PDF (`MT_IAMC_VFlow_UMA_Public_Graphs.pdf`)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf) · [Sister ComfyUI Study (`VFlow Local`)](https://github.com/DesignByH/VFlow-Local-study) · [Sister DX12 Gaming Study (`VFlow / GFlow`)](https://github.com/DesignByH/VFlow-study)
 
-> **Option A-Lite Scope Note:** Every cryptographic construction, protocol layout, system composition, and tiered out-of-VRAM streaming benchmark disclosed in this manuscript aligns 1:1 with the locked disclosure traceability matrix (`§§ 1–8`). Commercial trade secrets, production magic constants, internal domain-separation strings, exact C-ABI struct layouts, proprietary GPU curve weights, build seeds, and closed-source integration hooks are strictly omitted.
+> **Public Disclosure Scope:** Every cryptographic construction, system composition, and out-of-VRAM streaming benchmark in this manuscript follows Kerckhoffs's principle using standardized primitives (`AES-256-CTR`, `ChaCha20-256`, `BLAKE2s`, `FIPS 203 ML-KEM`, `TPM 2.0`, `Ed25519`). Commercial implementation constants, internal symbol layouts, proprietary curve weights, and closed-source integration hooks are omitted.
 
 **Target Academic Venues:** *IEEE Symposium on Security and Privacy (S&P)* / *USENIX Security* / *ACM CCS* / *IACR Cryptology ePrint Archive*  
 **Cryptographic & Ring-3 Security Testbed (`100%` CPU-Only):** Commodity `x86-64` (`Intel Core i9-13900K`, `24C/32T`, `31.69 GiB` `DDR5-6000` RAM, `Windows 11 Pro 10.0.26200`, native CNG `FIPS 203` + hardware `TPM 2.0`, Windows Defender active with `0` exclusions)  
@@ -26,11 +25,11 @@ We present **MT-IAMC** (*Moving-Target Interlaced Active-Memory Cryptography*), 
 
 ---
 
-## Visual Benchmark Summary (6-Page 300-DPI Study)
+## Visual Benchmark Summary (6-Page Graphs Packet)
 
 ![MT-IAMC + V-Laut v3.1 + VFlow-UMA Visual Summary](figures/mt_iamc_vflow_uma_social_preview_1280x640.png)
 
-*Download full-resolution 300-DPI 6-page benchmark packet: **[MT_IAMC_VFlow_UMA_Public_Graphs.pdf](MT_IAMC_VFlow_UMA_Public_Graphs.pdf)***
+*Download full-resolution 6-page benchmark graphs PDF: **[MT_IAMC_VFlow_UMA_Public_Graphs.pdf](MT_IAMC_VFlow_UMA_Public_Graphs.pdf)***
 
 <details>
 <summary><strong>Expand Inline Previews of All 6 Study Graph Pages (Figures 1–14)</strong></summary>
@@ -271,7 +270,7 @@ Calibrating discrete-event simulation strictly on measured DDR5 (`91.23 GB/s` re
 ## 7. Limitations, Trade-Secret Scope & Reproducibility Plan
 
 1. **Architectural & Hardware Physics Limitations:** As detailed in § 2.2, pure Ring-3 isolation does not defend against Ring-0 kernel compromise, hypervisor VMI, physical PCIe DMA, `SeDebugPrivilege`, or simultaneous dual-share DRAM capture; active-slot write malleability makes OS DACL hardening (`S-1-3-4` + `VULN-07` thread-pool sweep) mandatory; single slabs must remain $< 64\text{ GiB}$ with strictly unique $(\text{epoch}, \text{slab nonce})$ pairs; bulk batch-1 `70B` dense LLM decode remains PCIe-bound (`1.73 tok/s` `[MODEL]` vs. `5.12–16.38 tok/s` hardware UMA, and `8.91 s/tok` if bulk-encrypted via CPU `VFST`); and non-coherent `4 KiB` pointer-chasing/atomics hit a `45×–103×` Tier-3 PCIe wall.
-2. **Option A-Lite & Trade-Secret Redactions:** In accordance with Kerckhoffs's principle and Option A-Lite IP hygiene, this public manuscript omits production magic hex constants, exact internal domain-separation strings, exact C-ABI struct layouts and internal symbols, proprietary GPU control-curve LUT weights, closed-source runtime integration hooks, build seeds, local paths, and commercial pricing schedules.
+2. **Public Disclosure & Commercial Scope:** In accordance with Kerckhoffs's principle, this public manuscript omits production magic hex constants, exact internal domain-separation strings, exact C-ABI struct layouts and internal symbols, proprietary GPU control-curve LUT weights, closed-source runtime integration hooks, build seeds, local paths, and commercial pricing schedules.
 3. **Planned Verification Artifact Release:** We plan to release a standalone, signed black-box verification binary, deterministic KAT / Dudect / share-independence test vectors (using public non-production seeds), `VFlow-UMA` Static-VA A/B harness scripts, and anonymized raw JSON benchmark logs so external reviewers can reproduce every `[MEAS]` metric in §§ 4–5 without exposing commercial integration code.
 
 ---
@@ -281,7 +280,7 @@ Calibrating discrete-event simulation strictly on measured DDR5 (`91.23 GB/s` re
 Active-memory plaintext exposure and out-of-VRAM AI paging cliffs on everyday Windows workstations need not force an impossible choice among fragile Ring-0 kernel drivers, deprecated or server-locked hardware enclaves, million-fold FHE slowdowns, and `19`-second `WDDM` stalls. By composing standardized cryptographic primitives (`AES-256-CTR`, `ChaCha20-256`, `BLAKE2s`, `FIPS 203 ML-KEM`, `TPM 2.0 ECDH-P256`) with moving-target double-buffered Static-VA share banks, constant-time DOM Kogge-Stone and bit-demux LUT circuits, L1/L2 Ping-Pong zero-rest streaming, creation-time `S-1-3-4` + `VULN-07` thread-pool hardening, and `VFlow-UMA` Fixed-VA async L1+L0 tiering, **MT-IAMC + V-Laut v3.1 + VFlow-UMA** achieves `0.000000%` active-RAM plaintext leakage (`0/8` infostealer extraction), `38.5–85.5 ns` masked predicates (`|t| <= 2.714`), `4.05 GB/s` encrypted streaming on commodity CPUs with zero kernel drivers and zero antivirus detections, and **`1,625.36 / 59.21 tok/s`** out-of-VRAM MoE (`2.76×/2.19×` over Stock WDDM) plus **`1,962.63 tok/s`** `20.00 GiB` BF16 prefill (**`73.56×` rescue**, `0` VA drift, `MSE = 0.0`) on a consumer RTX 5080.
 
 > [!NOTE]
-> **Engineering Note — `AVC` as a Final Resolved `0B` Factory:** Across the end-to-end build, adversarial red-team audit (`v1.0 → v1.1`), and independent multi-stage verification of this study, **AVC (Advanced Vision Coordinator)** turned out to create and operate as a **super-efficient, final resolved `0B` (`0`-Blocker) engineering & verification factory**. Its hostile audit gate caught and blocked every initial defect (`3 Blocking / 2 Medium / 2 Low / 1 Nit` across telemetry attribution, Option A-Lite symbol scrubbing, and `300-DPI` chart rendering) and drove remediation and independent diff re-verification straight to a clean **`0B / 0M / 0L / 0N` (`VERDICT: PASS`)** final release.
+> **Engineering Note — `AVC` as a Final Resolved `0B` Factory:** Across the end-to-end build, adversarial red-team audit (`v1.0 → v1.1`), and independent multi-stage verification of this study, **AVC (Advanced Vision Coordinator)** turned out to create and operate as a **super-efficient, final resolved `0B` (`0`-Blocker) engineering & verification factory**. Its hostile audit gate caught and blocked every initial defect (`3 Blocking / 2 Medium / 2 Low / 1 Nit` across telemetry attribution, public disclosure scrubbing, and chart verification) and drove automated remediation and independent diff re-verification straight to a clean **`0B` (`0 Blocking / 0 Medium / 0 Low / 0 Nit`)** final release.
 
 ---
 
@@ -302,11 +301,10 @@ Active-memory plaintext exposure and out-of-VRAM AI paging cliffs on everyday Wi
 
 ---
 
-## Option A-Lite & Lockstep Compliance Note
+## Disclosure Scope & Audit Verification
 
-- **1:1 Lockstep Alignment (`§§ 1–8`):** All eight manuscript sections (`Abstract`, `§§ 1–8`, and `References`) remain aligned 1:1 with the locked disclosure traceability matrix. `VFlow-UMA` out-of-VRAM `tok/s` benchmarks and hardware-UMA crossover models are integrated strictly under § 5.3 (and summarized in Abstract, § 1, § 2.2, § 6, § 7, and § 8) using purely open Fixed-VA / async stream concepts (`Slot[0]`/`Slot[1]`, `0 B` D2H) with zero unbacked proprietary mechanisms or closed-source hooks.
-- **Option A-Lite & Privacy Verification:** Generalized modular rotation ($\text{rot}_{\text{base}} + r_{\text{step}} \cdot j \bmod 64$, $\gcd(r_{\text{step}}, 64)=1$), generalized odd 64-bit Weyl-stride modular salt ($\gamma \in 2\mathbb{Z}+1$), and formal context identifiers ($\text{ctx}_{*}$) replace all magic hex literals, internal KDF strings, C-ABI byte sizes, and internal symbols/filenames, with zero raw network identifiers, local file paths, or internal codenames.
-- **Final Resolved `0B` Factory Verification:** Independent multi-stage audit convergence confirmed **`0 Blocking / 0 Medium / 0 Low / 0 Nit` (`0B / 0M / 0L / 0N`, `VERDICT: PASS`)** across the manuscript, dynamic telemetry tables, and all 6 regenerated `300-DPI` graph pages.
+- **Architecture & Telemetry Scope:** All cryptographic constructions (`MT-IAMC + V-Laut v3.1`) and out-of-VRAM streaming benchmarks (`VFlow-UMA`) use standardized primitives and generalized parameters ($\text{rot}_{\text{base}} + r_{\text{step}} \cdot j \bmod 64$, $\gcd(r_{\text{step}}, 64)=1$; odd 64-bit Weyl-stride salt $\gamma \in 2\mathbb{Z}+1$; formal context identifiers $\text{ctx}_{*}$), omitting production hex literals, internal KDF strings, C-ABI byte sizes, and closed-source integration hooks.
+- **Final Resolved `0B` Factory Verification:** Independent multi-stage audit convergence confirmed **`0 Blocking / 0 Medium / 0 Low / 0 Nit` (`0B`)** across the manuscript, measured telemetry tables, and all 6 performance graph pages.
 
 ---
 

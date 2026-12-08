@@ -1,17 +1,18 @@
-VFlow Local Public Study Release
+MT-IAMC, V-Laut v3.1, and VFlow-UMA Public Study Release
 Copyright (c) 2026 Chris H.
 
 All reports, manuscript text, tables, and figures in this repository
-(README.md, ONE_PAGE_STUDY.md, VFlow_Local_One_Page_Study.pdf, CITATION.cff, and figures/)
+(README.md, MT_IAMC_VFlow_UMA_Public_Graphs.pdf, CITATION.cff, .zenodo.json, and figures/)
 are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 Important Exclusions & Patent Reservation:
-  1. Proprietary Runtime Excluded: The VFlow Local runtime software (its source code and compiled binaries) is
-     proprietary, is not part of this repository, and is not licensed under this repository.
-  2. No Patent or Trademark License (Patent Pending): Pursuant to Section 2(b)(2) of the CC BY 4.0 International
-     Public License, patent and trademark rights are explicitly NOT licensed under this release. All patent rights
-     covering the VFlow and VFlow Local architectures and methods are expressly reserved
-     (U.S. Provisional Patent Applications Pending).
+  1. Proprietary Runtime Excluded: The MT-IAMC, V-Laut v3.1, and VFlow-UMA runtime software
+     (source code and compiled binaries) is proprietary, is not part of this repository, and is not
+     licensed under this repository.
+  2. No Patent or Trademark License (Patent Pending): Pursuant to Section 2(b)(2) of the CC BY 4.0
+     International Public License, patent and trademark rights are explicitly NOT licensed under
+     this release. All patent rights covering the MT-IAMC, V-Laut v3.1, and VFlow-UMA architectures
+     and methods are expressly reserved (Patent Pending).
 
 --------------------------------------------------------------------------------------------------------------------
 Creative Commons Attribution 4.0 International (CC BY 4.0) — Summary
@@ -23,7 +24,7 @@ You are free to:
 
 Under the following terms:
   - Attribution: You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-    Credit as: "Chris H., ComfyUI on 8-16 GB Windows GPUs: 16 / 16 Stock Video Hangs Rescued, Up to 2.74x Faster Generation While Keeping Precision, and Emulated 8 GB / PCIe 3.0 Outperforming Stock 12 GB / PCIe 5.0 Across 194 Audited Runs, 2026".
+    Credit as: "Chris H., MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware, 2026".
   - No additional restrictions: You may not apply legal terms or technological measures that legally restrict others
     from doing anything the license permits.
   - No patent or trademark license: Patent and trademark rights are not licensed under CC BY 4.0 (Section 2(b)(2)).

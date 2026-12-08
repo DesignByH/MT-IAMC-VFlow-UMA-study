@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware"
-message: "If you reference this Option A-Lite public study or benchmark graphs, please cite it using these metadata."
+message: "If you reference this public study or benchmark graphs, please cite it using these metadata."
 type: report
 authors:
   - family-names: "H."
