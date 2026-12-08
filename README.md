@@ -3,10 +3,11 @@
 **Author:** Chris H. · **Released:** 8 December 2026 · *Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
 
 [![DOI: 10.5281/zenodo.24972486](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24972486-blue)](https://doi.org/10.5281/zenodo.24972486)
+[![Public Web Release & Scholar Page](https://img.shields.io/badge/Web%20Release-GitHub%20Pages-0ea5e9)](https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
 [![6-Page Performance Graphs PDF](https://img.shields.io/badge/PDF-6--Page%20Performance%20Graphs-1d4ed8)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf)
 
-**Companion Artifacts & Sister Studies:** [6-Page Performance Graphs PDF (`MT_IAMC_VFlow_UMA_Public_Graphs.pdf`)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf) · [Sister ComfyUI Study (`VFlow Local`)](https://github.com/DesignByH/VFlow-Local-study) · [Sister DX12 Gaming Study (`VFlow / GFlow`)](https://github.com/DesignByH/VFlow-study)
+**Companion Artifacts & Sister Studies:** [Public Web Release & Scholar Page](https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/) · [Full Study Paper PDF (`MT_IAMC_VFlow_UMA_Study_Paper.pdf`)](https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/MT_IAMC_VFlow_UMA_Study_Paper.pdf) · [6-Page Performance Graphs PDF (`MT_IAMC_VFlow_UMA_Public_Graphs.pdf`)](MT_IAMC_VFlow_UMA_Public_Graphs.pdf) · [Sister ComfyUI Study (`VFlow Local`)](https://github.com/DesignByH/VFlow-Local-study) · [Sister DX12 Gaming Study (`VFlow / GFlow`)](https://github.com/DesignByH/VFlow-study)
 
 > **Public Disclosure Scope:** Every cryptographic construction, system composition, and out-of-VRAM streaming benchmark in this manuscript follows Kerckhoffs's principle using standardized primitives (`AES-256-CTR`, `ChaCha20-256`, `BLAKE2s`, `FIPS 203 ML-KEM`, `TPM 2.0`, `Ed25519`). Commercial implementation constants, internal symbol layouts, proprietary curve weights, and closed-source integration hooks are omitted.
 

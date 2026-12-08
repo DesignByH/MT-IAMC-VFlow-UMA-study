@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>73x Faster Out-of-VRAM AI &amp; Zero-Driver Windows Active-RAM Defense — MT-IAMC + VFlow-UMA Study</title>
+  <meta name="description" content="Open Windows 11 + RTX 5080 16 GB benchmark study: 73.56x faster out-of-VRAM 20 GB AI prefill, 2.76x faster MoE at 2.7x lower GPU power, and 0/8 live infostealer secret extraction with zero kernel drivers. Patent Pending.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/">
+
+  <!-- Google Scholar Highwire Press Meta Tags -->
+  <meta name="citation_title" content="MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware">
+  <meta name="citation_author" content="H., Chris">
+  <meta name="citation_publication_date" content="2026/12/08">
+  <meta name="citation_online_date" content="2026/12/08">
+  <meta name="citation_doi" content="10.5281/zenodo.24972486">
+  <meta name="citation_technical_report_institution" content="Independent Research (DesignByH)">
+  <meta name="citation_language" content="en">
+  <meta name="citation_abstract_html_url" content="https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/">
+  <meta name="citation_pdf_url" content="https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/MT_IAMC_VFlow_UMA_Study_Paper.pdf">
+  <meta name="citation_keywords" content="Active-Memory Cryptography; MT-IAMC; VFlow-UMA; Out-of-VRAM Inference; WDDM; RTX 5080; Domain-Oriented Masking; Post-Quantum ML-KEM; Windows Security">
+
+  <!-- OpenGraph & Twitter Social Discovery -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="73x Faster Out-of-VRAM AI &amp; Zero-Driver Windows Active-RAM Defense — MT-IAMC + VFlow-UMA Study">
+  <meta property="og:description" content="Open Windows 11 + RTX 5080 16 GB benchmark study: 73.56x faster out-of-VRAM 20 GB AI prefill, 2.76x faster MoE at 2.7x lower GPU power, and 0/8 live infostealer secret extraction with zero kernel drivers. Patent Pending.">
+  <meta property="og:url" content="https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/">
+  <meta property="og:image" content="https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/assets/mt_iamc_vflow_uma_social_preview_1280x640.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="article:published_time" content="2026-12-08">
+  <meta property="article:author" content="Chris H.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="73x Faster Out-of-VRAM AI &amp; Zero-Driver Windows Active-RAM Defense — MT-IAMC + VFlow-UMA Study">
+  <meta name="twitter:description" content="Open Windows 11 + RTX 5080 16 GB benchmark study: 73.56x faster out-of-VRAM 20 GB AI prefill, 2.76x faster MoE at 2.7x lower GPU power, and 0/8 live infostealer secret extraction with zero kernel drivers. Patent Pending.">
+  <meta name="twitter:image" content="https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/assets/mt_iamc_vflow_uma_social_preview_1280x640.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "73x Faster Out-of-VRAM AI & Zero-Driver Active-RAM Defense on Windows",
+  "alternativeHeadline": "MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware",
+  "name": "MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware",
+  "author": {
+    "@type": "Person",
+    "name": "Chris H.",
+    "alternateName": "DesignByH",
+    "url": "https://github.com/DesignByH"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DesignByH Independent Research",
+    "url": "https://github.com/DesignByH"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "inLanguage": "en",
+  "identifier": "https://doi.org/10.5281/zenodo.24972486",
+  "sameAs": [
+    "https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study",
+    "https://doi.org/10.5281/zenodo.24972486"
+  ],
+  "url": "https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "image": "https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/assets/mt_iamc_vflow_uma_social_preview_1280x640.png",
+  "description": "Open Windows 11 + RTX 5080 16 GB benchmark study: 73.56x faster out-of-VRAM 20 GB AI prefill, 2.76x faster MoE at 2.7x lower GPU power, and 0/8 live infostealer secret extraction with zero kernel drivers. Patent Pending.",
+  "keywords": [
+    "Active-Memory Cryptography",
+    "MT-IAMC",
+    "V-Laut v3.1",
+    "VFlow-UMA",
+    "Out-of-VRAM Inference",
+    "RTX 5080",
+    "WDDM",
+    "Domain-Oriented Masking",
+    "Post-Quantum ML-KEM",
+    "Windows Security"
+  ],
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "name": "Full Study Paper (Text-Selectable PDF)",
+      "contentUrl": "https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/MT_IAMC_VFlow_UMA_Study_Paper.pdf"
+    },
+    {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "name": "6-Page Performance Graphs Packet (PDF)",
+      "contentUrl": "https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/MT_IAMC_VFlow_UMA_Public_Graphs.pdf"
+    }
+  ]
+}
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b101b;
+      --surface: #121a2a;
+      --surface-2: #182338;
+      --border: #253452;
+      --text: #e6edf7;
+      --muted: #9db0ce;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --accent-warm: #f59e0b;
+      --danger: #f87171;
+      --maxw: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #162440 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+      font-weight: 600;
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+    }
+    .hero {
+      padding: 28px 0 18px;
+    }
+    h1 {
+      margin: 12px 0 10px;
+      font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 920px;
+      margin: 0 0 14px;
+    }
+    .meta-line {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 20px 0 26px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: #ffffff;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+    .btn:hover {
+      text-decoration: none;
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      border-color: #38bdf8;
+    }
+    .btn-green {
+      background: linear-gradient(135deg, #15803d, #16a34a);
+      border-color: #4ade80;
+    }
+    .hero-img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+      display: block;
+      margin: 14px 0 28px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .kpi-val {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+    .kpi-val.green { color: #4ade80; }
+    .kpi-val.cyan { color: #38bdf8; }
+    .kpi-val.amber { color: #fbbf24; }
+    .kpi-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-top: 6px;
+      color: #dbeafe;
+    }
+    .kpi-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 26px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.38rem;
+      color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 20px 0 10px;
+      font-size: 1.08rem;
+      color: #bae6fd;
+    }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 12px 20px; padding: 0; }
+    li { margin-bottom: 6px; }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-2);
+      color: #ffffff;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    tr:hover td { background: rgba(56, 189, 248, 0.04); }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .callout {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+    .fig-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .fig-card img {
+      width: 100%;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+    .fig-cap {
+      padding: 10px 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .fig-cap strong { color: #ffffff; display: block; margin-bottom: 2px; }
+    pre {
+      background: #080d16;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .sister-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .sister-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .sister-card h3 { margin-top: 0; color: #ffffff; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div><span class="pill">OPEN PUBLIC RESEARCH RELEASE · CC BY 4.0</span></div>
+      <div>
+        <a href="https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study">GitHub Repository</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24972486">Zenodo DOI: 10.5281/zenodo.24972486</a> ·
+        <a href="#graphs">6-Page Graphs</a> ·
+        <a href="#cite">Cite</a>
+      </div>
+    </div>
+
+    <header class="hero">
+      <h1>73× Faster Out-of-VRAM AI &amp; Zero-Driver Active-RAM Defense on Windows</h1>
+      <p class="subtitle">
+        <strong>MT-IAMC, V-Laut v3.1, and VFlow-UMA:</strong> Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware
+      </p>
+      <div class="meta-line">
+        <strong>Author:</strong> Chris H. (<a href="https://github.com/DesignByH">DesignByH</a>) ·
+        <strong>Released:</strong> 8 December 2026 ·
+        <strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24972486">10.5281/zenodo.24972486</a> ·
+        <strong>Status:</strong> Patent Pending
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="MT_IAMC_VFlow_UMA_Study_Paper.pdf">Download Full Study Paper (Text-Selectable PDF)</a>
+        <a class="btn btn-green" href="MT_IAMC_VFlow_UMA_Public_Graphs.pdf">Download 6-Page Benchmark Graphs (PDF)</a>
+        <a class="btn" href="https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study">View Full Repository on GitHub</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.24972486">View Archived Record on Zenodo</a>
+      </div>
+
+      <img class="hero-img" src="assets/mt_iamc_vflow_uma_social_preview_1280x640.png" width="1280" height="640" alt="MT-IAMC, V-Laut v3.1, and VFlow-UMA Visual Benchmark Summary">
+    </header>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-val cyan">73.56× Faster</div>
+        <div class="kpi-label">Out-of-VRAM 20 GiB Prefill (B=512)</div>
+        <div class="kpi-sub">1,962.63 tok/s vs. 26.68 tok/s on stock Windows shared memory (RTX 5080 16 GiB, MSE = 0.0, 0 VA drift)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val green">2.76× / 2.19×</div>
+        <div class="kpi-label">Out-of-VRAM MoE at 2.7× Less Power</div>
+        <div class="kpi-sub">1,625.36 tok/s prefill &amp; 59.21 tok/s decode on 16.42 GiB MoE at 36.47 W vs. 97.72 W stock WDDM spill</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val green">0 / 8 (0.000%)</div>
+        <div class="kpi-label">Live Windows 11 Infostealer Capture</div>
+        <div class="kpi-sub">Down from 8/8 (100%) plaintext RAM theft — pure user mode, 0 kernel drivers, 0 Windows Defender alerts</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val amber">4.05 GB/s</div>
+        <div class="kpi-label">Zero-Plaintext Active-RAM Streaming</div>
+        <div class="kpi-sub">38.5–85.5 ns constant-time DOM predicates (|t| &le; 2.714 Dudect) &amp; 10.20M ops/s masked quant LUTs</div>
+      </div>
+    </div>
+
+    <section id="abstract">
+      <h2>Abstract &amp; Release Summary</h2>
+      <p>
+        Standard disk encryption, TLS, and OS credential stores protect secrets at rest and in transit, yet expose active credentials, policy tables, and proprietary AI model weights in contiguous plaintext host RAM during execution — enabling commodity same-user infostealers to extract <strong>100%</strong> of unlocked secrets via unprivileged memory reads and process minidumps. Existing active-memory defenses force painful tradeoffs: kernel-mode drivers risk system instability and break overlays, consumer silicon enclaves (Intel SGX) were deprecated on modern desktop CPUs while cloud confidential VMs cannot serve air-gapped endpoints, and FHE/MPC incur 10<sup>5</sup>×–10<sup>7</sup>× latency penalties. Simultaneously, running local AI models exceeding discrete 16 GiB VRAM on Windows PCs via stock OS WDDM shared memory triggers severe host-device paging cliffs (<strong>73.56×</strong> slowdown in B=512 prefill).
+      </p>
+      <p>
+        We present <strong>MT-IAMC</strong> (<em>Moving-Target Interlaced Active-Memory Cryptography</em>), <strong>V-Laut v3.1</strong>, and <strong>VFlow-UMA</strong> — a pure user-mode (<strong>0 kernel drivers, 0 hardware enclaves</strong>) active-memory cryptographic execution and tiered Static-VA streaming architecture built strictly atop standardized primitives (AES-256-CTR, ChaCha20-256, BLAKE2s-128/256, FIPS 203 ML-KEM-768/1024, TPM 2.0 ECDH-P256, and RFC 8032 Ed25519). Across a live 4-vector Windows 11 infostealer evaluation and an independent red-team cryptanalysis (<code>v1.0 &rarr; v1.1</code>), MT-IAMC + V-Laut v3.1 cut secret extraction from <strong>8/8 (100%)</strong> to <strong>0/8 (0.000%)</strong>, achieved <strong>0.000000%</strong> plaintext capture across <strong>138.12 MB</strong> of unhardened RAM scraping, and passed Windows Defender with 0 detections. Paired with live RTX 5080 <strong>VFlow-UMA</strong> tiered L1+L0 execution, Fixed-VA async streaming delivers <strong>1,625.36 / 59.21 tok/s</strong> on out-of-VRAM 16.42 GiB MoE (2.76× prefill / 2.19× decode at 2.7× lower GPU power) and <strong>1,962.63 tok/s</strong> on 20.00 GiB BF16 B=512 prefill (<strong>73.56× rescue</strong> over Stock WDDM, 324/324 swaps with 0 VA drift and MSE = 0.0), while cleanly delineating honest hardware-UMA boundaries.
+      </p>
+      <div class="callout">
+        <strong>Testbeds &amp; Epistemic Labeling:</strong> Cryptographic &amp; Ring-3 benchmarks ran 100% CPU-only on an Intel Core i9-13900K (24C/32T, 31.69 GiB DDR5-6000, Windows 11 Pro 10.0.26200, native CNG FIPS 203 + hardware TPM 2.0, Windows Defender active with 0 exclusions). Live out-of-VRAM AI benchmarks ran on the same workstation with an NVIDIA GeForce RTX 5080 16 GiB GDDR7 (PCIe 5.0 x16, WDDM 3.2). Every figure distinguishes directly measured runs <code>[MEAS]</code>, calibrated analytical crossovers <code>[MODEL]</code>, and published literature/specs <code>[DOC]</code>.
+      </div>
+    </section>
+
+    <section id="vflow-uma">
+      <h2>1. Live RTX 5080 Out-of-VRAM AI Streaming (VFlow-UMA)</h2>
+
+      <h3>Part A — Production GGUF Models (<code>llama-bench</code> CUDA SM_120, <code>[MEAS]</code>)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model &amp; Configuration</th>
+              <th class="num">Prefill pp512 (tok/s)</th>
+              <th class="num">Decode (tok/s)</th>
+              <th class="num">Peak VRAM (MiB)</th>
+              <th class="num">GPU Median Power</th>
+              <th>Measured Delta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Inkling-2-Mini (16.42 GiB MoE)</strong> — Stock WDDM Spill</td>
+              <td class="num">588.58</td>
+              <td class="num">27.05 (tg128)</td>
+              <td class="num">14,645</td>
+              <td class="num">97.72 W (96% util)</td>
+              <td>1.00× baseline (starved on WDDM spill)</td>
+            </tr>
+            <tr>
+              <td><strong>Tiered L1+L0 Auto-Fit (8T P-cores, 0 WDDM spill)</strong></td>
+              <td class="num"><strong>1,625.36</strong></td>
+              <td class="num"><strong>59.21</strong> (tg128)</td>
+              <td class="num">14,618</td>
+              <td class="num"><strong>36.47 W</strong> (2% util)</td>
+              <td><strong>2.76× prefill / 2.19× decode; 2.7× lower GPU power</strong></td>
+            </tr>
+            <tr>
+              <td>All-in-VRAM Reference (IQ3_XXS, 10.86 GiB)</td>
+              <td class="num">2,037.32</td>
+              <td class="num">79.66 (tg128)</td>
+              <td class="num">12,912</td>
+              <td class="num">52.38 W</td>
+              <td>100% L1 GDDR7 reference ceiling</td>
+            </tr>
+            <tr>
+              <td><strong>Qwen3.8-27B Dense (13.41 GiB, 8K ctx)</strong> — Native L1 vs. Forced Spill</td>
+              <td class="num"><strong>2,287.07</strong> / 2,232.03</td>
+              <td class="num"><strong>51.33</strong> / 36.11 (tg64)</td>
+              <td class="num">14,975 / 14,817</td>
+              <td class="num">60.27 W / 200.7 W</td>
+              <td>Forced margin spill costs <strong>&minus;29.7%</strong> decode</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Part B — Live 20.00 GiB BF16 VFlow-UMA Static-VA Async Prototype (<code>[MEAS]</code>)</h3>
+      <p>
+        Splitting 40 &times; 512.0 MiB (20.00 GiB BF16) layers into 22 stationary layers (11.0 GiB) in L1 GDDR7 + 18 spilled layers (9.0 GiB) in pinned L0 DDR5 streamed across K=2 Fixed-VA ping-pong slots (1.0 GiB) with 0 B D2H writeback:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Batch Regime</th>
+              <th class="num">Stock WDDM Overflow</th>
+              <th class="num">Naive Sync Offload</th>
+              <th class="num">VFlow-UMA Static-VA Async</th>
+              <th class="num">vs. Stock WDDM</th>
+              <th class="num">vs. Naive Sync</th>
+              <th>Parity &amp; VA Invariance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>B = 1 Decode</strong></td>
+              <td class="num">545.98 ms (1.83 tok/s)</td>
+              <td class="num">657.31 ms (1.52 tok/s)</td>
+              <td class="num"><strong>232.00 ms (4.31 tok/s)</strong></td>
+              <td class="num"><strong>2.35×</strong></td>
+              <td class="num"><strong>2.83×</strong></td>
+              <td>MSE = 0.0, 0 VA drift</td>
+            </tr>
+            <tr>
+              <td><strong>B = 128 Batched</strong></td>
+              <td class="num">1,024.40 ms (124.95 tok/s)</td>
+              <td class="num">625.72 ms (204.56 tok/s)</td>
+              <td class="num"><strong>225.06 ms (568.72 tok/s)</strong></td>
+              <td class="num"><strong>4.55×</strong></td>
+              <td class="num"><strong>2.78×</strong></td>
+              <td>MSE = 0.0, 0 VA drift</td>
+            </tr>
+            <tr>
+              <td><strong>B = 512 Prefill</strong></td>
+              <td class="num">19,189.17 ms (26.68 tok/s)</td>
+              <td class="num">708.21 ms (722.95 tok/s)</td>
+              <td class="num"><strong>260.87 ms (1,962.63 tok/s)</strong></td>
+              <td class="num"><strong>73.56×</strong></td>
+              <td class="num"><strong>2.71×</strong></td>
+              <td>MSE = 0.0, 0 VA drift (324/324 swaps)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Part C — Honest Hardware-UMA Comparison Boundaries (<code>[MODEL]</code> from <code>[MEAS]</code> Anchors)</h3>
+      <ul>
+        <li><strong>Where discrete RTX 5080 VFlow-UMA wins:</strong> 70B Dense Q4 B=512 prefill reaches <strong>642.30 tok/s</strong> (2.02× NVIDIA DGX Spark, 2.10× AMD Strix Halo, 2.20× Apple M3 Ultra, 3.57× Apple M4 Max), and 235B Sparse MoE at 85% L1 hot-expert hit rate reaches <strong>30.50 tok/s</strong> (6.41× Stock WDDM, 1.56× DGX Spark, 1.68× Strix Halo).</li>
+        <li><strong>Where hardware cache-coherent SoC UMA wins:</strong> Single-stream 70B Dense B=1 decode (5.12–16.38 tok/s on Strix Halo / DGX Spark / M4 Max / M3 Ultra vs. 1.73 tok/s PCIe-bound RTX 5080 VFlow-UMA) and non-coherent 4 KiB pointer-chasing / CPU&harr;GPU atomics (44.9×–103.3× discrete PCIe coherence wall).</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2>2. Zero-Driver Active-RAM Security (MT-IAMC + V-Laut v3.1)</h2>
+      <p>
+        Live 4-vector Windows 11 same-user infostealer simulation targeting 8 synthetic secrets (OAuth2 tokens, session cookies, SSH Ed25519 keys, BIP-39/PQ wallet seeds) with zero kernel drivers and Windows Defender active (<code>[MEAS]</code>):
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Attack Vector (<code>[MEAS]</code>)</th>
+              <th>Arm A: Plaintext RAM</th>
+              <th>Arm B-v30: No VULN-07 Sweep</th>
+              <th>Arm B (v3.1): S-1-3-4 + VULN-07 + MT-IAMC</th>
+              <th>Arm C: MT-IAMC (OS DACL Off)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>ReadProcessMemory</code> Extracted</td>
+              <td><strong>8/8</strong> (6.06 MB)</td>
+              <td>0/8 (err=5)</td>
+              <td><strong>0/8 (err=5)</strong></td>
+              <td><strong>0/8</strong> (9.34 MB, 0 hits)</td>
+            </tr>
+            <tr>
+              <td><code>MiniDumpWithFullMemory</code></td>
+              <td><strong>8/8</strong> (14.14 MB)</td>
+              <td>0/8 (0 B, err=5)</td>
+              <td><strong>0/8 (0 B, err=5)</strong></td>
+              <td><strong>0/8</strong> (22.52 MB, 0 hits)</td>
+            </tr>
+            <tr>
+              <td><code>OpenProcess(WRITE_DAC)</code></td>
+              <td>10/10 Allowed</td>
+              <td>0/10 (err=5)</td>
+              <td><strong>0/10 (err=5)</strong></td>
+              <td>10/10 Allowed</td>
+            </tr>
+            <tr>
+              <td><code>OpenThread(GET_CONTEXT)</code></td>
+              <td>8/8 Scraped</td>
+              <td>3/8 Blocked (5 OS pool open)</td>
+              <td><strong>8/8 Blocked (err=5)</strong></td>
+              <td>8/8 Scraped</td>
+            </tr>
+            <tr>
+              <td><strong>Combined Secrets Extracted</strong></td>
+              <td><strong>8/8 (100.0%)</strong></td>
+              <td>0/8 (0.000%)</td>
+              <td><strong>0/8 (0.000%)</strong></td>
+              <td><strong>0/8 (0.000%, 0 partial)</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>Core Throughput &amp; Constant-Time Proof (<code>[MEAS]</code>):</strong> <strong>4,049.93 MB/s</strong> (4.05 GB/s) Stream and <strong>2,528.75 MB/s</strong> zero-rest Transport at 16T; DOM predicates in <strong>38.5–85.5 ns</strong> and 16-entry Bit-Demux LUT in <strong>1.08 &micro;s</strong> (<code>|t| &le; 2.714</code> RDTSCP Dudect; 12,081/12,081 verification vectors passed); <strong>0/0/0</strong> canary hits across 138.12 MB unhardened RAM scraping after <code>v1.0 &rarr; v1.1</code> red-team remediation.</li>
+        <li><strong>Real-World Systems Workloads (<code>[MEAS]</code>):</strong> <strong>10.20M ops/s</strong> masked FinTech quant risk LUTs (16T), <strong>3.024 GB/s</strong> HIPAA/PHI streams, <strong>336,535 QPS</strong> (12.9 &micro;s p50) overlay-safe two-process gaming/cloud IPC, and <strong>0.015%–0.305%</strong> overhead protecting 16 MiB–1.17 GB confidential LoRA adapters (bandwidth-invisible when layer dwell &ge; 254.6 ms/GB).</li>
+        <li><strong>Honest Threat Model Boundary:</strong> Pure Ring-3 isolation defends against same-user unprivileged infostealers, memory scrapers, minidumps, and ACL escalation on a trusted OS — it does <strong>not</strong> stop compromised Ring-0 kernels, hypervisor VMI, physical PCIe DMA, or cold-boot DRAM extraction (where silicon TEEs remain mandatory).</li>
+      </ul>
+    </section>
+
+    <section id="graphs">
+      <h2>3. 6-Page Visual Benchmark Graphs Gallery</h2>
+      <p>
+        Click any figure below to inspect full resolution, or <a href="MT_IAMC_VFlow_UMA_Public_Graphs.pdf">download the complete 6-page PDF packet</a>.
+      </p>
+      <div class="gallery">
+        <div class="fig-card">
+          <a href="assets/page_1.png"><img src="assets/page_1.png" loading="lazy" alt="Page 1: Zero-Plaintext Active-Memory Streaming and Multi-Thread Scaling"></a>
+          <div class="fig-cap"><strong>Page 1 — Active-Memory Streaming</strong>Zero-plaintext VFST throughput &amp; 1T&rarr;16T scaling (4.05 GB/s).</div>
+        </div>
+        <div class="fig-card">
+          <a href="assets/page_2.png"><img src="assets/page_2.png" loading="lazy" alt="Page 2: DOM Predicate Latency, Bit-Demux LUTs and RDTSCP Dudect Proof"></a>
+          <div class="fig-cap"><strong>Page 2 — Constant-Time DOM Predicates</strong>38.5–85.5 ns predicates, Bit-Demux LUTs &amp; Dudect timing proof.</div>
+        </div>
+        <div class="fig-card">
+          <a href="assets/page_3.png"><img src="assets/page_3.png" loading="lazy" alt="Page 3: Live 4-Vector Windows 11 Infostealer Defense and VULN-07 Closure"></a>
+          <div class="fig-cap"><strong>Page 3 — Live Infostealer Defense</strong>4-vector Windows 11 test, VULN-07 thread sweep &amp; red-team audit.</div>
+        </div>
+        <div class="fig-card">
+          <a href="assets/page_4.png"><img src="assets/page_4.png" loading="lazy" alt="Page 4: Live RTX 5080 VFlow-UMA Out-of-VRAM MoE and 20 GiB BF16 Prefill"></a>
+          <div class="fig-cap"><strong>Page 4 — Live RTX 5080 VFlow-UMA</strong>2.76× MoE speedup at 2.7× lower power &amp; 73.56× 20 GiB prefill rescue.</div>
+        </div>
+        <div class="fig-card">
+          <a href="assets/page_5.png"><img src="assets/page_5.png" loading="lazy" alt="Page 5: Hardware-UMA Honesty Boundaries and Air-Gapped Economics"></a>
+          <div class="fig-cap"><strong>Page 5 — Hardware-UMA Boundaries</strong>70B/235B crossovers vs. M3 Ultra, M4 Max, Strix Halo &amp; DGX Spark.</div>
+        </div>
+        <div class="fig-card">
+          <a href="assets/page_6.png"><img src="assets/page_6.png" loading="lazy" alt="Page 6: Complete Study Throughput Ladder and Four-Tier Honesty Architecture"></a>
+          <div class="fig-cap"><strong>Page 6 — Throughput Ladder &amp; Architecture</strong>End-to-end study summary &amp; four-tier honesty architecture.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="references">
+      <h2>4. Selected Academic References &amp; Standards</h2>
+      <ol>
+        <li>NIST. <em>FIPS PUB 197: Advanced Encryption Standard (AES)</em> &amp; <em>SP 800-38A: Recommendation for Block Cipher Modes of Operation</em>.</li>
+        <li>Y. Nir and A. Langley. <em>ChaCha20 and Poly1305 for IETF Protocols</em>. IETF RFC 8439, 2018.</li>
+        <li>M.-J. Saarinen and J.-P. Aumasson. <em>The BLAKE2 Cryptographic Hash and Message Authentication Code (MAC)</em>. IETF RFC 7693, 2015.</li>
+        <li>NIST. <em>FIPS PUB 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM)</em>, 2024; &amp; <em>SP 800-227</em>, 2025.</li>
+        <li>S. Josefsson and I. Liusvaara. <em>Edwards-Curve Digital Signature Algorithm (EdDSA)</em>. IETF RFC 8032, 2017.</li>
+        <li>H. Gross, S. Mangard, and T. Korak. <em>Domain-Oriented Masking: Compact Masked Hardware Implementations with Arbitrary Protection Order</em>. ACM TISSEC / TIFS, 2016.</li>
+        <li>O. Reparaz, J. Balasch, and I. Verbauwhede. <em>Dude, is my code constant time?</em> DATE, 2017.</li>
+        <li>T. M&uuml;ller, F. C. Freiling, and A. Dewald. <em>TRESOR Runs Encryption Securely Outside RAM</em>. USENIX Security, 2011.</li>
+        <li>J. G&ouml;tzfried, T. M&uuml;ller, G. Drescher, S. N&uuml;rnberger, and M. Backes. <em>RamCrypt: Kernel-based Address Space Encryption for User-mode Processes</em>. ACM AsiaCCS, 2016.</li>
+        <li>J. W. Bos, C. Hubain, W. Michiels, and P. Teuwen. <em>Differential Computation Analysis: Hiding your White-Box Designs is Not Enough</em>. CHES, 2016.</li>
+        <li>E. Stefanov et al. <em>Path ORAM: An Extremely Simple Oblivious RAM Protocol</em>. ACM CCS, 2013.</li>
+        <li>P. M. Kogge and H. S. Stone. <em>A Parallel Algorithm for the Efficient Solution of a General Class of Recurrence Equations</em>. IEEE Transactions on Computers, 1973.</li>
+      </ol>
+    </section>
+
+    <section id="cite">
+      <h2>5. Citation (BibTeX) &amp; Companion Studies</h2>
+      <pre>@techreport{chris_h_2026_mt_iamc_vflow_uma,
+  author      = {H., Chris},
+  title       = {MT-IAMC, V-Laut v3.1, and VFlow-UMA: Sub-Microsecond Active-Memory Cryptography and Zero-Plaintext Tiered AI Streaming on Commodity Hardware},
+  institution = {Independent Research (DesignByH)},
+  year        = {2026},
+  month       = dec,
+  doi         = {10.5281/zenodo.24972486},
+  url         = {https://designbyh.github.io/MT-IAMC-VFlow-UMA-study/}
+}</pre>
+
+      <div class="sister-grid">
+        <div class="sister-card">
+          <h3>VFlow Local for ComfyUI (8–16 GB Windows GPUs)</h3>
+          <p>194 audited runs measuring up to <strong>2.74× faster</strong> ComfyUI image/video workflows and zero video freezes on 8–16 GB Windows GPUs without upgrading your GPU.</p>
+          <p>
+            <a href="https://github.com/DesignByH/VFlow-Local-study">Read Open Study on GitHub</a> ·
+            <a href="https://www.patreon.com/DesignedByH/posts/vflow-local-for-177605440?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link">Public Beta on Patreon</a> <em>(Patreon membership required)</em>
+          </p>
+        </div>
+        <div class="sister-card">
+          <h3>VFlow / GFlow DirectX 12 Gaming Study</h3>
+          <p>234 audited Cyberpunk 2077 1440p Ray Tracing Ultra runs demonstrating +25% average FPS and 98.5% fewer VRAM-eviction hitches on 8 GB Windows GPUs.</p>
+          <p><a href="https://github.com/DesignByH/VFlow-study">Read Open Study on GitHub</a></p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Engineering Note — AVC as a Final Resolved 0B Factory:</strong> Across the build, adversarial red-team audit (<code>v1.0 &rarr; v1.1</code>), and independent multi-stage verification of this study, <strong>AVC (Advanced Vision Coordinator)</strong> operated as a final resolved 0B (0 Blocking / 0 Medium / 0 Low / 0 Nit) verification factory.
+      </div>
+    </section>
+
+    <footer>
+      Engineered and validated with <strong>AVC (Advanced Vision Coordinator)</strong> · Patent Pending ·
+      Study text and figures licensed under <a href="https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study/blob/main/LICENSE">CC BY 4.0</a> ·
+      Author: Chris H. (<a href="https://github.com/DesignByH">github.com/DesignByH</a>)
+    </footer>
+  </div>
+</body>
+</html>
